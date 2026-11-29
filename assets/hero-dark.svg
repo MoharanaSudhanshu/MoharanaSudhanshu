@@ -32,7 +32,7 @@
 
 
 <text x="51" y="274" fill="#E6EDF3" font-family="Arial,sans-serif" font-size="23" font-weight="bold">Software Developer</text>
-<text x="51" y="307" fill="#34D399" font-family="Arial,sans-serif" font-size="16">Full Stack Development | Deep Learning</text>
+<text x="51" y="307" fill="#34D399" font-family="Arial,sans-serif" font-size="16">Full Stack Development | AI/ML</text>
 <text x="51" y="340" fill="#94A3B8" font-family="Arial,sans-serif" font-size="16">Building scalable applications and impactful software solutions.</text>
 
 <line x1="51" y1="374" x2="680" y2="374" stroke="#263640"/>
@@ -80,7 +80,7 @@
 <text x="790" y="154" fill="#A78BFA">    name = <tspan fill="#FBBF24">'Sudhanshu'</tspan></text>
 <text x="790" y="181" fill="#A78BFA">    role = <tspan fill="#34D399">'Software Engineer'</tspan></text>
 <text x="790" y="208" fill="#A78BFA">    stack = <tspan fill="#FBBF24">'MERN Stack'</tspan></text>
-<text x="790" y="235" fill="#A78BFA">    languages = <tspan fill="#34D399">['C++', 'Python', 'JS']</tspan></text>
+<text x="790" y="235" fill="#A78BFA">    languages = <tspan fill="#34D399">['Java', 'Python', 'JS']</tspan></text>
 <text x="790" y="262" fill="#A78BFA">    focus = <tspan fill="#34D399">'Full Stack Development'</tspan></text>
 <text x="790" y="289" fill="#A78BFA">    def <tspan fill="#60A5FA">solve</tspan>(self, problem):</text>
 <text x="790" y="316" fill="#A78BFA">        return <tspan fill="#FBBF24">'Smart Solutions'</tspan></text>
