@@ -1,6 +1,74 @@
+
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" fill="none">
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#F5F8FA"/><stop offset="1" stop-color="#EEF3F5"/></linearGradient>
- <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#087F5B" stop-opacity=".16"/><stop offset="1" stop-color="#0891B2" stop-opacity=".02"/></linearGradient>
- <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#718394" opacity=".18"/></pattern>
-</defs><rect width="1200" height="300" rx="18" fill="url(#bg)"/><rect x="1" y="1" width="1198" height="298" rx="17" stroke="#D7E1E7"/><ellipse cx="1040" cy="150" rx="250" ry="180" fill="url(#glow)"/><text x="55" y="76" fill="#087F5B" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1.4">GET IN TOUCH</text><text x="55" y="133" fill="#172B3A" font-family="Arial,sans-serif" font-size="36" font-weight="700">Let’s build something meaningful.</text><text x="55" y="174" fill="#536777" font-family="Arial,sans-serif" font-size="16">Open to collaboration, internships and software engineering opportunities.</text><rect x="55" y="211" width="220" height="48" rx="9" fill="#E5F5EF" stroke="#087F5B"/><text x="165" y="241" text-anchor="middle" fill="#087F5B" font-family="Arial,sans-serif" font-size="15" font-weight="700">LET’S CONNECT</text><text x="1118" y="257" text-anchor="end" fill="#536777" font-family="monospace" font-size="12">ODISHA, INDIA · CSE 2027</text></svg>
+ <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+  <stop stop-color="#0B1117"/>
+  <stop offset="1" stop-color="#101C20"/>
+ </linearGradient>
+ <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+  <stop stop-color="#34D399" stop-opacity=".18"/>
+  <stop offset="1" stop-color="#22D3EE" stop-opacity=".02"/>
+ </linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+  <stop stop-color="#34D399"/>
+  <stop offset="1" stop-color="#22D3EE"/>
+ </linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+  <circle cx="2" cy="2" r="1" fill="#64748B" opacity=".18"/>
+ </pattern>
+</defs>
+
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+<rect x="1" y="1" width="1198" height="298" rx="17" stroke="#263640"/>
+<ellipse cx="1040" cy="150" rx="250" ry="180" fill="url(#glow)"/>
+
+<text x="55" y="68" fill="#34D399" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1.5">GET IN TOUCH</text>
+
+<text x="55" y="125" fill="#E6EDF3" font-family="Arial,sans-serif" font-size="36" font-weight="700">Let's build something meaningful.</text>
+
+<text x="55" y="163" fill="#94A3B8" font-family="Arial,sans-serif" font-size="16">Open to collaboration, internships and software engineering opportunities.</text>
+
+<text x="55" y="207" fill="#CBD5E1" font-family="Arial,sans-serif" font-size="13" font-weight="700">CONNECT WITH ME</text>
+
+<!-- GitHub -->
+<a href="https://github.com/MoharanaSudhanshu" target="_blank">
+ <rect x="55" y="222" width="120" height="43" rx="8" fill="#17252C" stroke="#344650"/>
+ <text x="115" y="249" text-anchor="middle" fill="#E6EDF3" font-family="Arial,sans-serif" font-size="14" font-weight="600">GitHub ↗</text>
+</a>
+
+<!-- LinkedIn -->
+<a href="https://linkedin.com/in/sudhanshu-sekhar-moharana-518b85290" target="_blank">
+ <rect x="187" y="222" width="125" height="43" rx="8" fill="#17252C" stroke="#344650"/>
+ <text x="249" y="249" text-anchor="middle" fill="#E6EDF3" font-family="Arial,sans-serif" font-size="14" font-weight="600">LinkedIn ↗</text>
+</a>
+
+<!-- Portfolio -->
+<a href="https://moharanasudhanshu.netlify.app/" target="_blank">
+ <rect x="324" y="222" width="125" height="43" rx="8" fill="#17252C" stroke="#344650"/>
+ <text x="386" y="249" text-anchor="middle" fill="#E6EDF3" font-family="Arial,sans-serif" font-size="14" font-weight="600">Portfolio ↗</text>
+</a>
+
+<!-- Email -->
+<a href="mailto:moharanasudhanshu1@gmail.com">
+ <rect x="461" y="222" width="115" height="43" rx="8" fill="#064E3B" fill-opacity=".45" stroke="#34D399"/>
+ <text x="518" y="249" text-anchor="middle" fill="#34D399" font-family="Arial,sans-serif" font-size="14" font-weight="600">Email ↗</text>
+</a>
+
+<!-- Right side decorative code -->
+<rect x="800" y="48" width="345" height="185" rx="13" fill="#090E15" stroke="#263640"/>
+<path d="M813 48H1132Q1145 48 1145 61V82H800V61Q800 48 813 48Z" fill="#111923"/>
+<circle cx="820" cy="65" r="4" fill="#F87171"/>
+<circle cx="836" cy="65" r="4" fill="#FBBF24"/>
+<circle cx="852" cy="65" r="4" fill="#34D399"/>
+<text x="875" y="69" fill="#94A3B8" font-family="monospace" font-size="11">connect.py</text>
+
+<g font-family="monospace" font-size="13">
+ <text x="820" y="112" fill="#C084FC">class <tspan fill="#E6EDF3">Connect:</tspan></text>
+ <text x="820" y="140" fill="#34D399">    passion = <tspan fill="#FBBF24">'Development'</tspan></text>
+ <text x="820" y="168" fill="#34D399">    mindset = <tspan fill="#FBBF24">'Keep Building'</tspan></text>
+ <text x="820" y="196" fill="#C084FC">    return <tspan fill="#E6EDF3">'Let's Connect!'</tspan></text>
+</g>
+
+<text x="1145" y="272" text-anchor="end" fill="#64748B" font-family="monospace" font-size="12">ODISHA, INDIA · CSE 2027</text>
+</svg>
