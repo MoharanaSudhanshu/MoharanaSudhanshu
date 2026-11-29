@@ -1,0 +1,66 @@
+
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#0B1117"/>
+    <stop offset="1" stop-color="#101C20"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#34D399"/>
+    <stop offset="1" stop-color="#22D3EE"/>
+  </linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1" fill="#64748B" opacity=".18"/>
+  </pattern>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="20"/>
+  </filter>
+</defs>
+
+<rect width="1200" height="360" rx="20" fill="url(#bg)"/>
+<rect width="1200" height="360" rx="20" fill="url(#dots)"/>
+<circle cx="1000" cy="160" r="170" fill="#10B981" opacity=".07" filter="url(#glow)"/>
+<rect x="1" y="1" width="1198" height="358" rx="19" stroke="#263640"/>
+
+<rect x="48" y="44" width="230" height="34" rx="17" fill="#064E3B" fill-opacity=".35" stroke="#065F46"/>
+<circle cx="67" cy="61" r="5" fill="#34D399"/>
+<text x="82" y="66" fill="#34D399" font-family="monospace" font-size="13" font-weight="bold" letter-spacing="1.5">OPEN TO OPPORTUNITIES</text>
+
+<text x="48" y="151" fill="#E5EDF5" font-family="Arial, sans-serif" font-size="57" font-weight="bold">Sudhanshu</text>
+<text x="48" y="213" fill="#E5EDF5" font-family="Arial, sans-serif" font-size="57" font-weight="bold">Moharana</text>
+
+<text x="50" y="254" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="23" font-weight="bold">AI/ML Engineer <tspan fill="#34D399">|</tspan> Full Stack Developer</text>
+<text x="50" y="291" fill="#94A3B8" font-family="Arial, sans-serif" font-size="16">Building intelligent systems and impactful software solutions.</text>
+
+<line x1="50" y1="320" x2="690" y2="320" stroke="#334155"/>
+<text x="50" y="343" fill="#64748B" font-family="monospace" font-size="12">CSE '27  /  SUIIT  /  INDIA</text>
+
+<!-- Code editor -->
+<rect x="735" y="42" width="425" height="275" rx="14" fill="#090E15" stroke="#263640"/>
+<rect x="735" y="42" width="425" height="43" rx="14" fill="#111923"/>
+<path d="M735 71V85H1160V71" fill="#111923"/>
+<circle cx="758" cy="63" r="5" fill="#F87171"/>
+<circle cx="776" cy="63" r="5" fill="#FBBF24"/>
+<circle cx="794" cy="63" r="5" fill="#34D399"/>
+<text x="830" y="67" fill="#94A3B8" font-family="monospace" font-size="12">developer.py</text>
+<text x="1125" y="67" fill="#34D399" font-family="monospace" font-size="12">PY</text>
+
+<g font-family="monospace" font-size="13">
+  <g fill="#64748B">
+    <text x="755" y="115">01</text>
+    <text x="755" y="145">02</text>
+    <text x="755" y="175">03</text>
+    <text x="755" y="205">04</text>
+    <text x="755" y="235">05</text>
+    <text x="755" y="265">06</text>
+    <text x="755" y="295">07</text>
+  </g>
+  <text x="790" y="115" fill="#C084FC">class <tspan fill="#F8FAFC">Developer:</tspan></text>
+  <text x="790" y="145" fill="#34D399">    name = <tspan fill="#FBBF24">"Sudhanshu"</tspan></text>
+  <text x="790" y="175" fill="#34D399">    focus = <tspan fill="#FBBF24">"AI/ML"</tspan></text>
+  <text x="790" y="205" fill="#34D399">    build = <tspan fill="#FBBF24">"Full Stack"</tspan></text>
+  <text x="790" y="235" fill="#C084FC">    def <tspan fill="#60A5FA">innovate</tspan>(self):</text>
+  <text x="790" y="265" fill="#CBD5E1">        return <tspan fill="#FBBF24">"Impact"</tspan></text>
+  <text x="790" y="295" fill="#34D399"># Always learning...</text>
+</g>
+</svg>
