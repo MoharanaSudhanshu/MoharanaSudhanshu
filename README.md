@@ -1,156 +1,93 @@
+<!-- Profile README inspired by the supplied hazratali-dev repository structure.
+     Custom SVG assets live in ./assets and switch by GitHub theme. -->
 
-<div align="center">
-  <img src="assets/profile-hero.svg" width="100%" alt="Sudhanshu Moharana - AI/ML Engineer and Full Stack Developer"/>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img alt="Sudhanshu Moharana — AI/ML Engineer and Full Stack Developer" src="./assets/hero-light.svg" width="100%">
+</picture>
 
-<br/>
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/strip-about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/strip-about-light.svg">
+  <img alt="01 About" src="./assets/strip-about-light.svg" width="100%">
+</picture></p>
 
-## <img src="https://img.shields.io/badge/01-ABOUT-34D399?style=flat-square" /> About
+I'm **Sudhanshu Sekhar Moharana**, a Computer Science and Engineering student at **Sambalpur University Institute of Information Technology (SUIIT)**, graduating in 2027.
 
-I'm **Sudhanshu Sekhar Moharana**, a Computer Science Engineering student at **Sambalpur University Institute of Information Technology (SUIIT)**.
+I work across **AI/ML, Deep Learning and Full Stack Development**. I enjoy building intelligent applications, exploring computer vision and turning technical ideas into practical software.
 
-I focus on building intelligent applications, developing scalable software and exploring the intersection of Artificial Intelligence and Full Stack Development.
+I was a **Research Intern at NIT Rourkela (May–July 2025)** and a **Vocational Trainee at Rourkela Steel Plant (April–May 2025)**.
 
-My interests include Deep Learning, Computer Vision, Generative AI and backend engineering. I enjoy transforming complex ideas into practical solutions.
+<sub>Odisha, India &nbsp;·&nbsp; B.Tech, Computer Science & Engineering &nbsp;·&nbsp; 2023–2027</sub>
 
-Currently pursuing B.Tech in Computer Science and Engineering (2023–2027).
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/strip-services-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/strip-services-light.svg">
+  <img alt="02 What I do" src="./assets/strip-services-light.svg" width="100%">
+</picture></p>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/services-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/services-light.svg">
+  <img alt="Areas of focus: AI and deep learning, computer vision, generative AI and RAG, full stack development, backend and APIs, security research." src="./assets/services-light.svg" width="100%">
+</picture>
 
-## <img src="https://img.shields.io/badge/02-EXPERTISE-34D399?style=flat-square" /> What I Do
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**Artificial Intelligence & Deep Learning**
-
-- Artificial Neural Networks
-- Convolutional Neural Networks
-- Computer Vision
-- Medical Image Analysis
-- Generative AI
-- Retrieval-Augmented Generation
-
-</td>
-<td width="50%" valign="top">
-
-**Software Development**
-
-- React.js & Next.js
-- Node.js & Express.js
-- Python & FastAPI
-- REST API Development
-- MongoDB & MySQL
-- Full Stack Applications
-
-</td>
-</tr>
-</table>
-
----
-
-## <img src="https://img.shields.io/badge/03-SELECTED%20WORK-34D399?style=flat-square" /> Selected Projects
-
-**01 / PROTECTSCAN**
-
-Privacy-focused deep learning framework for breast cancer detection using CNN architectures, encryption and Grad-CAM explainability.
-
-`Python` `TensorFlow` `ResNet` `EfficientNet` `OpenCV`
-
-**02 / DocuMind AI**
-
-AI-powered document intelligence platform for PDF ingestion, semantic search and question answering using RAG.
-
-`Next.js` `FastAPI` `LangChain` `Supabase`
-
-**03 / DriveEase**
-
-MERN stack car rental platform with authentication, vehicle management, booking workflows and REST APIs.
-
-`React` `Node.js` `Express` `MongoDB`
-
-**04 / Heart Disease Prediction**
-
-Machine learning application for predicting heart disease using Logistic Regression and Random Forest.
-
-`Python` `Scikit-learn` `Flask`
-
-**05 / IoMT Intrusion Detection System**
-
-Deep learning-based intrusion detection research for the Internet of Medical Things, with blockchain integration as a future direction.
-
-`Python` `ANN` `Deep Learning` `Cybersecurity`
-
----
-
-## <img src="https://img.shields.io/badge/04-TECHNOLOGY-34D399?style=flat-square" /> Technical Stack
-
-**Languages**
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/strip-work-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/strip-work-light.svg">
+  <img alt="03 Selected work" src="./assets/strip-work-light.svg" width="100%">
+</picture></p>
 
 <p>
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts,mysql"/>
+  <a href="https://github.com/MoharanaSudhanshu?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-01-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-01-light.svg"><img alt="PROTECTSCAN — privacy-focused breast cancer detection using deep learning and explainability." src="./assets/project-01-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/MoharanaSudhanshu?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-02-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-02-light.svg"><img alt="DocuMind AI — document intelligence using retrieval augmented generation." src="./assets/project-02-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/MoharanaSudhanshu?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-03-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-03-light.svg"><img alt="DriveEase — MERN car rental platform." src="./assets/project-03-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/MoharanaSudhanshu?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-04-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-04-light.svg"><img alt="IoMT Intrusion Detection — deep learning based research project." src="./assets/project-04-light.svg" width="49%"></picture></a>
 </p>
 
-**Frontend & Backend**
+<p align="center"><sub>Explore repositories and project source code on <a href="https://github.com/MoharanaSudhanshu?tab=repositories">GitHub</a>.</sub></p>
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,nodejs,express,fastapi"/>
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/strip-stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/strip-stack-light.svg">
+  <img alt="04 Tech stack" src="./assets/strip-stack-light.svg" width="100%">
+</picture></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+  <img alt="Technical skills grouped by languages, frontend, backend, AI and ML, databases and developer tools." src="./assets/stack-light.svg" width="100%">
+</picture>
+
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/strip-journey-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/strip-journey-light.svg">
+  <img alt="05 Journey" src="./assets/strip-journey-light.svg" width="100%">
+</picture></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/journey-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/journey-light.svg">
+  <img alt="Education and experience timeline: SUIIT, Rourkela Steel Plant and NIT Rourkela." src="./assets/journey-light.svg" width="100%">
+</picture>
+
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/strip-contact-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/strip-contact-light.svg">
+  <img alt="06 Contact" src="./assets/strip-contact-light.svg" width="100%">
+</picture></p>
+
+<a href="https://www.linkedin.com/in/sudhanshu-sekhar-moharana-518b85290/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/contact-light.svg">
+  <img alt="Get in touch — connect with Sudhanshu on LinkedIn." src="./assets/contact-light.svg" width="100%">
+</picture></a>
+
+<p align="center">
+  <a href="https://github.com/MoharanaSudhanshu">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/sudhanshu-sekhar-moharana-518b85290/">LinkedIn</a>
 </p>
 
-**AI / ML & Databases**
-
-<p>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,mongodb,mysql,supabase,postgres"/>
-</p>
-
-**Tools & Platforms**
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman,figma"/>
-</p>
-
----
-
-## <img src="https://img.shields.io/badge/05-EXPERIENCE-34D399?style=flat-square" /> Experience & Education
-
-**Research Intern | NIT Rourkela**
-
-May 2025 – July 2025
-
-Worked on research involving deep learning, medical image analysis and privacy-preserving techniques.
-
-**Vocational Trainee | Rourkela Steel Plant**
-
-April 2025 – May 2025
-
-Gained exposure to industrial processes and real-world engineering environments.
-
-**B.Tech | Computer Science & Engineering**
-
-Sambalpur University Institute of Information Technology
-
-2023 – 2027
-
----
-
-## <img src="https://img.shields.io/badge/06-GITHUB-34D399?style=flat-square" /> GitHub Activity
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MoharanaSudhanshu&bg_color=0d1117&color=34d399&line=34d399&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity"/>
-</div>
-
----
-
-## <img src="https://img.shields.io/badge/07-CONNECT-34D399?style=flat-square" /> Let's Connect
-
-I'm always open to connecting with developers, collaborating on interesting projects and exploring opportunities in software engineering and AI.
-
-- **GitHub:** https://github.com/MoharanaSudhanshu
-- **LinkedIn:** https://www.linkedin.com/in/sudhanshu-sekhar-moharana-518b85290/
-
-<div align="center">
-
-<sub>Building intelligent systems. Driving meaningful impact.</sub>
-
-</div>
+<p align="center"><sub>Building intelligent systems. Driving meaningful impact.</sub></p>
