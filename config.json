@@ -1,0 +1,52 @@
+{
+  "githubUsername": "MoharanaSudhanshu",
+  "shortName": "SUDHAN",
+  "name": "Sudhanshu Sekhar Moharana",
+  "role": "CSE Student · AI/ML Enthusiast · Full-Stack Developer",
+  "location": "Sambalpur, India",
+  "about": [
+    { "message": "Building DocuMind AI and an ANN-based IoMT intrusion detection system", "date": "today" },
+    { "message": "Learning deep learning, system design and production-ready AI", "date": "this week" },
+    { "message": "Shipped DriveEase, PROTECTSCAN and full-stack projects", "date": "last month" },
+    { "message": "Started my software development journey", "date": "2024" }
+  ],
+  "stack": ["C", "C++", "Java", "Python", "JavaScript", "React", "Node.js", "Express", "MongoDB", "MySQL", "FastAPI", "TensorFlow", "PyTorch", "LangChain", "Git", "Docker"],
+  "projects": [
+    {
+      "name": "DocuMind-AI",
+      "url": "https://github.com/MoharanaSudhanshu/DocuMind-AI",
+      "description": "A document intelligence app that turns uploaded PDFs into conversational, searchable knowledge.",
+      "language": "Python",
+      "tags": ["FastAPI", "LangChain", "Supabase"]
+    },
+    {
+      "name": "driveease",
+      "url": "https://github.com/MoharanaSudhanshu/driveease",
+      "description": "A MERN car-rental platform with REST APIs and streamlined booking management.",
+      "language": "JavaScript",
+      "tags": ["MERN", "REST API", "MongoDB"]
+    },
+    {
+      "name": "PROTECTSCAN",
+      "url": "https://github.com/MoharanaSudhanshu/PROTECTSCAN",
+      "description": "Privacy-focused deep-learning workflow for mammogram analysis and explainable predictions.",
+      "language": "Python",
+      "tags": ["CNN", "ResNet", "Grad-CAM"]
+    },
+    {
+      "name": "Heart-Disease-Prediction",
+      "url": "https://github.com/MoharanaSudhanshu/Heart-Disease-Prediction",
+      "description": "A machine-learning system that predicts heart-disease risk from clinical attributes.",
+      "language": "Python",
+      "tags": ["Scikit-learn", "Flask", "ML"]
+    }
+  ],
+  "links": {
+    "instagram": "",
+    "github": "https://github.com/MoharanaSudhanshu",
+    "linkedin": "https://www.linkedin.com/in/sudhanshu-sekhar-moharana-518b85290/",
+    "email": "mailto:moharanasudhanshu1@gmail.com"
+  },
+  "photo": "../avatar.webp",
+  "accent": "red"
+}
