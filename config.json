@@ -1,9 +1,10 @@
 {
-  "githubUsername": "MoharanaSudhanshu",
-  "shortName": "SUDHAN",
   "name": "Sudhanshu Sekhar Moharana",
+  "shortName": "SUDHANSHU",
+  "photo": "avatar.png",
   "role": "CSE Student · AI/ML Enthusiast · Full-Stack Developer",
-  "location": "Sambalpur, India",
+  "location": "Sambalpur, India"
+
   "about": [
     { "message": "Building DocuMind AI and an ANN-based IoMT intrusion detection system", "date": "today" },
     { "message": "Learning deep learning, system design and production-ready AI", "date": "this week" },
