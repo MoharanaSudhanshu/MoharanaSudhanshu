@@ -1099,7 +1099,7 @@ const projects = (
 ).slice(0, 4);
 
 async function renderProject(project, index, theme, mode) {
-  const body = `
+  let body = `
     ${txt(35, 55, `PROJECT 0${index + 1}`, 10,
       'var(--accent)')}
 
