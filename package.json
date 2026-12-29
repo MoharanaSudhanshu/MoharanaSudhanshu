@@ -4,11 +4,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "fetch": "node profile/fetch.mjs",
-    "render": "node profile/render.mjs",
-    "build": "npm run fetch && npm run render",
-    "preview": "node preview/server.mjs"
-  },
+  "fetch": "node profile/fetch.mjs",
+  "render": "node profile/render.mjs"
+},
   "dependencies": {
     "@fontsource/jetbrains-mono": "5.2.6",
     "detect-libc": "^2.1.2",
