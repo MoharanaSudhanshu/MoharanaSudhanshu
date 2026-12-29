@@ -440,7 +440,7 @@ async function saveCard(
 
 const photoPath = resolve(
   here,
-  config.photo || 'photo.png'
+  config.photo || 'avatar.png'
 );
 
 let portraitPixels;
