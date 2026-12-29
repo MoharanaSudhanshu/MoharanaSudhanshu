@@ -63,29 +63,52 @@ async function save(name,w,h,c,body,label,usedText='') {
   await writeFile(join(cardsDir,`${name}.svg`),svg);
 }
 
-// Photo -> 40 x 40 samples. High-luminance backdrop pixels become empty cells.
-const photo = await sharp(photoPath).extract({left:160,top:45,width:220,height:220}).resize(40,40,{fit:'cover',position:'centre'}).removeAlpha().raw().toBuffer();
+
+// Improved portrait: tighter crop, stronger contrast and sharper pixels.
+const photo = await sharp(photoPath)
+  .extract({ left: 175, top: 55, width: 190, height: 230 })
+  .resize(40, 40, { fit: 'fill' })
+  .greyscale()
+  .normalize()
+  .sharpen({ sigma: 1.1, m1: 1, m2: 2 })
+  .raw()
+  .toBuffer();
+
 function portraitGrid(c) {
-  let out='';
+  let out = '';
   const palette = c.shades;
-  for(let y=0;y<40;y++) for(let x=0;x<40;x++) {
-    const i=(y*40+x)*3, r=photo[i],g=photo[i+1],b=photo[i+2];
-    const lum=.2126*r+.7152*g+.0722*b;
-    const sat=Math.max(r,g,b)-Math.min(r,g,b);
-    if(lum>205 && sat<55 && y<15) continue;
-    const level=Math.max(0,Math.min(6,Math.floor((255-lum)/37)));
-    const shade=(sat<22 && lum>170)?0:level;
-    const delay=((x+y*40)%1600)/1600*1.2;
-    out+=`<rect class="tile" style="--d:${delay.toFixed(3)}s" x="${x*7.6}" y="${y*7.6}" width="6.1" height="6.1" rx="1.5" fill="${palette[shade]}"/>`;
+
+  for (let y = 0; y < 40; y++) {
+    for (let x = 0; x < 40; x++) {
+      const lum = photo[y * 40 + x];
+
+      // Improve separation between facial features.
+      const contrast = Math.max(
+        0,
+        Math.min(255, (lum - 128) * 1.35 + 128)
+      );
+
+      // Keep the background less distracting.
+      if (contrast > 238 && y < 12) continue;
+
+      const level = Math.max(
+        0,
+        Math.min(6, Math.round((255 - contrast) / 42.5))
+      );
+
+      const delay = ((x + y * 40) % 1600) / 1600 * 1.2;
+
+      out += `<rect class="tile"
+        style="--d:${delay.toFixed(3)}s"
+        x="${x * 7.6}" y="${y * 7.6}"
+        width="6.1" height="6.1"
+        rx="1.5" fill="${palette[level]}"/>`;
+    }
   }
+
   return out;
 }
-const glyphs={S:['01111','10000','10000','01110','00001','00001','11110'],U:['10001','10001','10001','10001','10001','10001','01110'],D:['11110','10001','10001','10001','10001','10001','11110'],H:['10001','10001','10001','11111','10001','10001','10001'],A:['01110','10001','10001','11111','10001','10001','10001'],N:['10001','11001','10101','10011','10001','10001','10001']};
-function pixelName(c) {
-  let out=''; const letters=config.shortName.toUpperCase().slice(); const cell=13, gap=4; const startX=0;
-  for(let n=0;n<letters.length;n++) { const rows=glyphs[letters[n]] || glyphs.S;
-    for(let y=0;y<7;y++) for(let x=0;x<5;x++) {
-      const on=rows[y][x]==='1'; const random=((x*17+y*13+n*23)%7)<3;
+
       const fill=on?c.shades[3]:(random?c.shades[0]:c.bg);
       const delay=(n*35+y*5+x)*.002;
       out+=`<rect class="tile" style="--d:${delay.toFixed(3)}s" x="${startX+n* (5*cell+gap)+x*cell}" y="${y*cell}" width="10" height="10" rx="2" fill="${fill}"/>`;
