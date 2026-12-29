@@ -82,7 +82,7 @@ function portraitGrid(c) {
 }
 const glyphs={S:['01111','10000','10000','01110','00001','00001','11110'],U:['10001','10001','10001','10001','10001','10001','01110'],D:['11110','10001','10001','10001','10001','10001','11110'],H:['10001','10001','10001','11111','10001','10001','10001'],A:['01110','10001','10001','11111','10001','10001','10001'],N:['10001','11001','10101','10011','10001','10001','10001']};
 function pixelName(c) {
-  let out=''; const letters=config.shortName.toUpperCase().slice(0,9); const cell=13, gap=4; const startX=0;
+  let out=''; const letters=config.shortName.toUpperCase().slice(); const cell=13, gap=4; const startX=0;
   for(let n=0;n<letters.length;n++) { const rows=glyphs[letters[n]] || glyphs.S;
     for(let y=0;y<7;y++) for(let x=0;x<5;x++) {
       const on=rows[y][x]==='1'; const random=((x*17+y*13+n*23)%7)<3;
