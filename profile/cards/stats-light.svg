@@ -197,7 +197,7 @@
           rx="2"
           fill="#9A0B10"/>
       
-      <text x="72" y="134" font-size="18" fill="var(--text)" text-anchor="middle" font-weight="bold">234</text>
+      <text x="72" y="134" font-size="18" fill="var(--text)" text-anchor="middle" font-weight="bold">238</text>
 
       <text x="72" y="365" font-size="9" fill="var(--muted)" text-anchor="middle">COMMITS</text>
     
@@ -276,7 +276,7 @@
           rx="2"
           fill="#E95A58"/>
       
-      <text x="520" y="213.52900863582454" font-size="18" fill="var(--text)" text-anchor="middle" font-weight="bold">12</text>
+      <text x="520" y="211.7163819883961" font-size="18" fill="var(--text)" text-anchor="middle" font-weight="bold">13</text>
 
       <text x="520" y="365" font-size="9" fill="var(--muted)" text-anchor="middle">REPOSITORIES</text>
     
